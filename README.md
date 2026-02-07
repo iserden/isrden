@@ -7,4 +7,4 @@ Interested in enterprise systems, business processes, and data-driven solutions.
 - 🧠 Focused on business process analysis and system integration
 - 🛠 Python, SQL, ERP, Data Analysis
 
-📫 Connect with me on LinkedIn
+📫 Connect with me on [LinkedIn](https://www.linkedin.com/in/ismail-erden-45b99b2b6/)
